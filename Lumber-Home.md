@@ -1,6 +1,6 @@
-<h2>Table of Contents</h2>
+# Table of Contents
 
-<h3>Project Overview</h3>
+## Project Overview
 
 <details>
   <summary>Functionality</summary>
