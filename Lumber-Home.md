@@ -1,10 +1,6 @@
-# Lumber: A Data Aggregation and Device Configuration Platform
+<h2>Table of Contents</h2>
 
-Lumber is a new open-source project that aims to provide a data aggregation and device configuration platform, as well as an SDK for app creators to connect with the hub and send data in a specific format, specify configuration options, or enable development features like live preview, shell access, and logs.
-
-## Table of Contents
-
-### Project Overview
+<h3>Project Overview</h3>
 
 <details>
   <summary>Functionality</summary>
