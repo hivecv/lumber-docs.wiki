@@ -1,5 +1,7 @@
 # Table of Contents
 
+- [Project Overview](#project-overview)
+
 ## Project Overview
 
 ### Functionalities
