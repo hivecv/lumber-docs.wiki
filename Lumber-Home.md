@@ -2,17 +2,14 @@
 
 ## Project Overview
 
-<details>
-  <summary>Functionalities</summary>
+### Functionalities
   
   LumberHub and LumberSDK will provide a wide range of functionality, including data aggregation, device configuration, and developer-facing features such as live preview, shell access, and logs.
   
   Read more in [Functionalities](Functionalities)
-</details>
 
-<details>
-  <summary>Open-source</summary>
+
+### Open-source
   
   LumberHub and LumberSDK are developed as open-source projects, in collaboration with the community, following best practices for open-source development.
 
-</details>
