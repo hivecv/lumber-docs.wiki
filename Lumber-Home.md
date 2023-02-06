@@ -15,6 +15,4 @@
   
   LumberHub and LumberSDK are developed as open-source projects, in collaboration with the community, following best practices for open-source development.
 
-
-  Read more in [Open-source](docs/overview/open-source.md)
 </details>
