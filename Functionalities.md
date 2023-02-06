@@ -1,6 +1,10 @@
 In this section, we will be discussing the core functionalities that LumberHub and LumberSDK will offer to their users. 
 
-We have divided these functionalities into three main categories - data aggregation, device configuration, and developer-facing features. The data aggregation category includes methods for uploading various forms of data such as RGB frames, depth frames, GPS positions, and more. The device configuration category includes the ability for developers to define a configuration schema for the hub and for users to input the correct data. The developer-facing features include live preview, shell access, and logging capabilities, which are only accessible if the developer enables them through specific methods in the SDK.
+We have divided these functionalities into three main categories - data aggregation, device configuration, and developer-facing features. 
+
+- The data aggregation category includes methods for uploading various forms of data such as RGB frames, depth frames, GPS positions, and more. 
+- The device configuration category includes the ability for developers to define a configuration schema for the hub and for users to input the correct data. 
+- The developer-facing features include live preview, shell access, and logging capabilities, which are only accessible if the developer enables them through specific methods in the SDK.
 
 ## Data Aggregation
 
